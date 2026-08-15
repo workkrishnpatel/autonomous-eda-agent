@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scipy
+matplotlib
+langchain
+langchain-groq
+langchain-core
+langgraph
+pydantic
+python-dotenv

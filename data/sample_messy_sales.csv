@@ -1,0 +1,816 @@
+order_id,category,price,quantity,customer_age,satisfaction_rating,region,discount_pct
+ORD00674,clothing,44.28,1,18.0,5.0,West,0.0
+ORD00087,books,190.88,1,39.0,5.0,South,0.0
+ORD00123,Clothing,43.46,1,33.0,1.0,East,5.0
+ORD00187,home & garden,74.03,3,22.0,1.0,South,5.0
+ORD00563,clothing,24.21,1,53.0,5.0,North,0.0
+ORD00470,clothing,39.31,2,38.0,5.0,South,5.0
+ORD00289,Electronics,120.51,3,40.0,,East,0.0
+ORD00375,home & garden,61.15,3,34.0,4.0,,5.0
+ORD00645,sports,304.78,3,46.0,2.0,West,0.0
+ORD00665,ELECTRONICS,188.14,3,42.0,,East,0.0
+ORD00591,Books,23.45,2,32.0,1.0,East,10.0
+ORD00096,Home & Garden,31.58,1,30.0,1.0,South,10.0
+ORD00046,sports,25.49,3,33.0,1.0,East,0.0
+ORD00480,Sports,52.51,3,44.0,3.0,North,0.0
+ORD00148,Sports,60.72,3,55.0,,North,0.0
+ORD00004,CLOTHING,45.95,1,40.0,3.0,South,0.0
+ORD00449,Clothing,36.23,2,,2.0,West,0.0
+ORD00454,clothing,41.85,1,35.0,2.0,North,20.0
+ORD00706,Home & Garden,65.55,1,21.0,5.0,North,0.0
+ORD00293,Books,20.52,5,40.0,1.0,North,0.0
+ORD00702,Home & Garden,59.55,5,37.0,1.0,North,0.0
+ORD00164,home & garden,52.03,5,23.0,1.0,East,0.0
+ORD00561,home & garden,49.91,2,30.0,1.0,North,5.0
+ORD00475,CLOTHING,32.42,8,43.0,5.0,North,0.0
+ORD00405,Books,26.1,1,28.0,5.0,West,
+ORD00788,CLOTHING,33.66,4,20.0,4.0,South,0.0
+ORD00430,books,16.23,2,26.0,3.0,South,0.0
+ORD00500,books,25.47,5,30.0,2.0,West,0.0
+ORD00188,Sports,62.69,4,33.0,3.0,North,0.0
+ORD00592,Electronics,262.14,2,26.0,5.0,North,0.0
+ORD00300,books,21.78,2,32.0,2.0,East,0.0
+ORD00381,Clothing,40.92,4,34.0,2.0,North,0.0
+ORD00025,Books,10.04,1,57.0,5.0,East,0.0
+ORD00456,Books,23.08,8,31.0,4.0,North,15.0
+ORD00092,books,20.49,2,23.0,5.0,South,0.0
+ORD00734,Electronics,288.38,4,41.0,1.0,East,0.0
+ORD00667,Clothing,19.32,1,56.0,4.0,East,0.0
+ORD00750,home & garden,31.76,5,21.0,3.0,North,0.0
+ORD00532,Home & Garden,95.08,1,35.0,4.0,East,0.0
+ORD00272,home & garden,60.58,3,42.0,5.0,North,0.0
+ORD00243,Home & Garden,17.34,4,24.0,4.0,East,15.0
+ORD00073,Books,12.07,1,41.0,1.0,West,0.0
+ORD00686,home & garden,71.13,3,43.0,3.0,East,10.0
+ORD00726,clothing,28.21,7,,5.0,South,0.0
+ORD00524,sports,37.94,2,25.0,3.0,,10.0
+ORD00508,Electronics,235.94,7,33.0,3.0,North,5.0
+ORD00788,CLOTHING,33.66,4,20.0,4.0,South,0.0
+ORD00095,Electronics,252.07,1,25.0,,,0.0
+ORD00026,Books,7.68,2,44.0,,South,10.0
+ORD00556,home & garden,40.97,1,18.0,4.0,North,0.0
+ORD00104,Books,11.63,5,26.0,,North,0.0
+ORD00553,ELECTRONICS,218.41,6,43.0,1.0,North,0.0
+ORD00177,CLOTHING,37.66,2,,5.0,North,0.0
+ORD00615,books,19.24,2,37.0,3.0,West,0.0
+ORD00274,Electronics,321.55,2,41.0,1.0,South,0.0
+ORD00258,Books,16.19,1,41.0,3.0,East,0.0
+ORD00574,Home & Garden,57.92,2,38.0,4.0,East,20.0
+ORD00423,Books,221.62,7,,2.0,North,0.0
+ORD00598,books,18.38,3,50.0,1.0,West,15.0
+ORD00635,Sports,24.07,8,45.0,5.0,West,0.0
+ORD00259,Sports,25.74,3,45.0,2.0,East,20.0
+ORD00786,Electronics,322.75,3,18.0,4.0,North,0.0
+ORD00787,sports,36.01,1,37.0,,North,0.0
+ORD00334,Electronics,232.38,3,18.0,2.0,North,0.0
+ORD00776,sports,53.56,3,57.0,4.0,East,10.0
+ORD00582,sports,58.43,2,41.0,3.0,East,5.0
+ORD00514,CLOTHING,25.73,2,30.0,,West,0.0
+ORD00282,books,14.83,1,,3.0,South,
+ORD00442,books,17.47,3,39.0,3.0,West,0.0
+ORD00325,home & garden,61.34,2,30.0,2.0,West,5.0
+ORD00455,books,11.34,6,35.0,5.0,East,0.0
+ORD00298,Books,21.68,1,37.0,,East,0.0
+ORD00387,sports,35.91,4,31.0,1.0,North,0.0
+ORD00297,Electronics,276.02,3,34.0,3.0,West,0.0
+ORD00402,Sports,39.87,1,22.0,,North,0.0
+ORD00135,Sports,25.66,1,35.0,1.0,South,0.0
+ORD00149,sports,47.66,4,47.0,3.0,South,0.0
+ORD00773,ELECTRONICS,231.12,1,27.0,2.0,East,0.0
+ORD00217,Books,20.98,7,34.0,3.0,South,0.0
+ORD00714,sports,33.96,3,26.0,3.0,West,5.0
+ORD00779,Home & Garden,66.87,3,18.0,5.0,West,0.0
+ORD00581,Books,10.55,7,51.0,5.0,North,0.0
+ORD00306,Clothing,30.89,3,57.0,5.0,North,0.0
+ORD00642,Sports,62.13,4,32.0,3.0,South,0.0
+ORD00744,Books,19.53,4,42.0,1.0,East,0.0
+ORD00063,CLOTHING,53.25,4,53.0,2.0,East,0.0
+ORD00191,Clothing,28.65,1,42.0,4.0,South,5.0
+ORD00202,electronics,295.76,3,45.0,,West,5.0
+ORD00519,CLOTHING,48.36,5,40.0,1.0,South,0.0
+ORD00586,sports,30.88,4,39.0,4.0,North,0.0
+ORD00317,Clothing,45.54,3,22.0,4.0,East,0.0
+ORD00095,Electronics,252.07,1,25.0,,,0.0
+ORD00344,ELECTRONICS,269.83,5,45.0,2.0,,10.0
+ORD00129,Sports,30.09,3,37.0,3.0,South,0.0
+ORD00221,ELECTRONICS,280.38,4,42.0,,South,0.0
+ORD00143,Books,24.6,1,24.0,3.0,East,0.0
+ORD00476,Books,18.55,3,23.0,,North,
+ORD00646,home & garden,17.81,2,30.0,4.0,East,0.0
+ORD00060,home & garden,83.81,3,49.0,,North,
+ORD00535,Clothing,43.82,6,56.0,2.0,South,0.0
+ORD00039,Clothing,54.32,3,49.0,4.0,South,0.0
+ORD00179,sports,85.95,1,26.0,5.0,East,0.0
+ORD00521,Clothing,31.48,4,51.0,4.0,East,0.0
+ORD00121,home & garden,32.77,2,46.0,5.0,South,15.0
+ORD00587,Sports,49.96,3,,1.0,North,5.0
+ORD00158,electronics,237.44,4,40.0,5.0,South,0.0
+ORD00066,ELECTRONICS,213.23,2,,4.0,East,0.0
+ORD00144,Sports,29.14,2,36.0,3.0,North,0.0
+ORD00545,Clothing,54.88,6,,3.0,East,5.0
+ORD00247,books,22.38,3,50.0,4.0,North,10.0
+ORD00538,Home & Garden,50.72,3,40.0,1.0,South,0.0
+ORD00780,sports,35.9,1,62.0,1.0,North,
+ORD00419,books,16.07,2,26.0,2.0,North,0.0
+ORD00352,Home & Garden,54.03,3,50.0,2.0,,0.0
+ORD00651,Electronics,231.39,2,44.0,5.0,South,0.0
+ORD00411,Sports,55.47,2,31.0,4.0,North,0.0
+ORD00168,sports,56.49,5,41.0,2.0,West,5.0
+ORD00341,sports,44.76,2,38.0,3.0,North,0.0
+ORD00278,books,25.63,1,32.0,5.0,North,0.0
+ORD00611,electronics,208.02,2,,5.0,West,0.0
+ORD00214,Clothing,42.9,3,54.0,3.0,South,5.0
+ORD00397,Sports,45.16,2,41.0,1.0,South,0.0
+ORD00576,books,23.0,3,48.0,4.0,North,
+ORD00183,Electronics,274.06,5,,5.0,North,5.0
+ORD00409,sports,64.53,5,38.0,2.0,East,0.0
+ORD00331,Books,18.3,3,29.0,3.0,North,10.0
+ORD00192,clothing,32.64,3,25.0,5.0,East,0.0
+ORD00566,Home & Garden,64.29,3,42.0,4.0,North,0.0
+ORD00526,Books,16.99,6,19.0,,West,10.0
+ORD00485,Books,21.42,3,28.0,5.0,East,0.0
+ORD00738,Home & Garden,47.63,3,43.0,1.0,West,15.0
+ORD00650,home & garden,33.03,3,25.0,5.0,East,0.0
+ORD00602,Home & Garden,57.21,4,,,East,10.0
+ORD00361,home & garden,86.68,2,,2.0,East,0.0
+ORD00671,electronics,210.94,1,49.0,5.0,South,0.0
+ORD00011,sports,49.16,1,22.0,4.0,North,
+ORD00606,CLOTHING,34.63,3,67.0,1.0,East,0.0
+ORD00530,CLOTHING,28.31,2,23.0,5.0,North,0.0
+ORD00299,CLOTHING,52.15,1,49.0,3.0,West,0.0
+ORD00610,electronics,236.08,6,36.0,1.0,East,0.0
+ORD00265,CLOTHING,30.54,9,31.0,2.0,,0.0
+ORD00293,Books,20.52,5,40.0,1.0,North,0.0
+ORD00444,clothing,41.79,6,67.0,4.0,West,0.0
+ORD00288,Sports,83.22,3,47.0,4.0,,0.0
+ORD00589,books,20.05,2,52.0,3.0,West,15.0
+ORD00022,Home & Garden,33.9,4,39.0,2.0,,0.0
+ORD00201,Books,28.34,3,46.0,2.0,West,0.0
+ORD00271,sports,44.57,1,36.0,4.0,East,20.0
+ORD00107,Electronics,314.35,3,56.0,1.0,West,0.0
+ORD00544,ELECTRONICS,254.32,4,35.0,3.0,North,5.0
+ORD00413,Electronics,257.66,10,53.0,3.0,East,0.0
+ORD00006,CLOTHING,41.59,3,18.0,4.0,North,0.0
+ORD00240,CLOTHING,16.11,5,54.0,2.0,North,0.0
+ORD00329,Home & Garden,67.95,2,36.0,,North,0.0
+ORD00372,Sports,41.72,3,32.0,3.0,South,
+ORD00316,Home & Garden,56.09,3,37.0,5.0,South,10.0
+ORD00666,clothing,30.64,4,34.0,1.0,South,0.0
+ORD00295,ELECTRONICS,221.64,3,18.0,2.0,West,10.0
+ORD00795,Sports,42.02,1,45.0,5.0,West,20.0
+ORD00559,Home & Garden,79.87,2,38.0,5.0,North,0.0
+ORD00655,books,11.25,5,61.0,2.0,South,0.0
+ORD00069,CLOTHING,26.97,2,23.0,4.0,South,0.0
+ORD00253,Sports,38.89,4,,1.0,South,0.0
+ORD00002,sports,42.94,4,28.0,4.0,North,10.0
+ORD00482,Clothing,35.65,5,48.0,3.0,South,0.0
+ORD00123,Clothing,43.46,1,33.0,1.0,East,5.0
+ORD00128,CLOTHING,42.62,1,38.0,2.0,East,0.0
+ORD00778,electronics,99.74,2,41.0,1.0,South,0.0
+ORD00739,books,16.49,1,28.0,2.0,North,0.0
+ORD00453,home & garden,80.11,4,41.0,1.0,North,5.0
+ORD00365,Books,13.27,3,41.0,4.0,South,10.0
+ORD00171,Clothing,29.76,2,44.0,1.0,East,0.0
+ORD00033,home & garden,36.98,1,40.0,5.0,East,0.0
+ORD00488,Books,27.54,4,39.0,,North,0.0
+ORD00492,ELECTRONICS,187.92,2,23.0,,West,5.0
+ORD00082,Electronics,137.14,4,,1.0,North,0.0
+ORD00169,Sports,42.48,1,23.0,2.0,South,10.0
+ORD00625,Books,9.31,2,56.0,2.0,North,0.0
+ORD00424,home & garden,48.08,5,41.0,2.0,West,0.0
+ORD00153,Sports,55.58,1,52.0,5.0,East,10.0
+ORD00740,Electronics,214.94,6,25.0,3.0,,0.0
+ORD00483,Sports,69.23,1,,2.0,West,10.0
+ORD00255,Books,19.62,3,33.0,5.0,East,
+ORD00120,books,8.9,4,38.0,3.0,East,0.0
+ORD00531,Home & Garden,33.59,3,42.0,,North,0.0
+ORD00593,Books,21.61,4,40.0,2.0,South,0.0
+ORD00070,Clothing,25.6,1,33.0,1.0,North,0.0
+ORD00722,clothing,23.98,1,18.0,1.0,South,0.0
+ORD00088,Electronics,253.28,3,41.0,1.0,West,10.0
+ORD00210,clothing,34.96,3,18.0,1.0,East,20.0
+ORD00494,clothing,15.39,3,21.0,2.0,East,0.0
+ORD00568,Home & Garden,44.64,3,36.0,5.0,East,0.0
+ORD00572,clothing,30.82,3,33.0,3.0,East,0.0
+ORD00305,Sports,55.31,1,28.0,1.0,East,15.0
+ORD00584,Electronics,191.13,4,51.0,,West,0.0
+ORD00057,ELECTRONICS,292.77,5,33.0,4.0,South,0.0
+ORD00117,sports,40.69,1,18.0,3.0,East,5.0
+ORD00093,home & garden,59.13,3,18.0,5.0,South,0.0
+ORD00232,CLOTHING,32.38,2,28.0,3.0,South,0.0
+ORD00074,books,14.8,3,55.0,,East,0.0
+ORD00324,Home & Garden,52.06,6,40.0,3.0,North,0.0
+ORD00503,home & garden,36.04,7,18.0,5.0,North,0.0
+ORD00481,books,15.16,6,22.0,1.0,West,
+ORD00392,ELECTRONICS,240.47,1,39.0,4.0,West,0.0
+ORD00257,Books,19.58,3,34.0,4.0,North,10.0
+ORD00641,clothing,26.81,4,18.0,4.0,West,0.0
+ORD00512,Home & Garden,49.7,2,18.0,2.0,,0.0
+ORD00351,Books,17.57,5,,1.0,North,0.0
+ORD00763,Clothing,11.27,1,38.0,2.0,North,0.0
+ORD00557,Clothing,46.8,5,31.0,,East,0.0
+ORD00640,electronics,195.21,2,37.0,1.0,East,0.0
+ORD00150,CLOTHING,37.16,1,37.0,,East,0.0
+ORD00522,books,20.07,2,29.0,3.0,West,0.0
+ORD00514,CLOTHING,25.73,2,30.0,,West,0.0
+ORD00180,home & garden,81.03,3,41.0,2.0,South,0.0
+ORD00675,electronics,102.53,4,48.0,,North,5.0
+ORD00783,books,24.02,1,29.0,5.0,North,0.0
+ORD00376,Electronics,76.64,5,43.0,3.0,South,0.0
+ORD00737,Home & Garden,41.64,3,55.0,3.0,North,0.0
+ORD00250,electronics,259.36,3,44.0,4.0,North,0.0
+ORD00502,Electronics,217.79,3,60.0,,North,0.0
+ORD00239,home & garden,72.89,3,31.0,4.0,South,0.0
+ORD00692,Sports,51.44,3,51.0,,West,0.0
+ORD00613,CLOTHING,32.53,7,34.0,1.0,West,0.0
+ORD00757,Home & Garden,78.44,3,78.0,5.0,North,0.0
+ORD00309,Electronics,263.88,3,43.0,2.0,North,0.0
+ORD00685,sports,43.68,1,41.0,3.0,East,
+ORD00021,books,25.08,2,59.0,4.0,East,0.0
+ORD00189,sports,65.46,2,18.0,2.0,North,0.0
+ORD00056,Books,13.24,4,39.0,1.0,North,0.0
+ORD00346,books,19.83,1,55.0,4.0,North,0.0
+ORD00753,sports,62.64,3,60.0,1.0,East,10.0
+ORD00369,Home & Garden,61.55,3,36.0,2.0,East,10.0
+ORD00599,electronics,299.07,2,30.0,5.0,East,5.0
+ORD00349,Sports,58.68,2,28.0,4.0,North,0.0
+ORD00118,sports,54.6,5,31.0,3.0,West,0.0
+ORD00694,Clothing,38.91,3,18.0,3.0,South,0.0
+ORD00431,books,11.22,3,38.0,4.0,South,10.0
+ORD00798,clothing,42.13,5,46.0,2.0,East,0.0
+ORD00707,Books,17.66,1,30.0,4.0,North,0.0
+ORD00097,ELECTRONICS,262.18,5,49.0,4.0,West,0.0
+ORD00669,Clothing,13.8,1,37.0,3.0,West,0.0
+ORD00477,electronics,277.2,3,47.0,1.0,East,0.0
+ORD00340,Books,23.99,4,44.0,5.0,North,0.0
+ORD00618,Books,16.08,2,33.0,4.0,South,0.0
+ORD00458,sports,54.06,2,18.0,5.0,East,0.0
+ORD00109,books,21.2,1,42.0,4.0,South,10.0
+ORD00543,electronics,2598.15,3,33.0,4.0,South,0.0
+ORD00155,clothing,15.67,5,31.0,5.0,East,0.0
+ORD00127,Sports,53.17,1,24.0,1.0,West,0.0
+ORD00760,Home & Garden,63.11,5,43.0,1.0,West,10.0
+ORD00457,ELECTRONICS,219.51,1,22.0,3.0,North,0.0
+ORD00207,Sports,66.32,3,45.0,,North,0.0
+ORD00062,Sports,67.17,1,20.0,4.0,South,0.0
+ORD00049,Sports,35.16,4,37.0,3.0,North,10.0
+ORD00752,Books,14.23,6,48.0,4.0,East,0.0
+ORD00137,home & garden,78.82,5,46.0,3.0,South,0.0
+ORD00311,Books,11.91,6,51.0,3.0,West,
+ORD00425,home & garden,62.74,4,,5.0,North,0.0
+ORD00749,electronics,132.46,4,32.0,1.0,North,5.0
+ORD00020,books,22.79,2,41.0,5.0,,5.0
+ORD00336,Clothing,43.17,2,49.0,1.0,East,20.0
+ORD00292,Clothing,24.51,4,49.0,3.0,West,0.0
+ORD00220,Books,26.18,1,40.0,4.0,East,0.0
+ORD00614,ELECTRONICS,149.4,6,,2.0,South,20.0
+ORD00677,Clothing,33.63,6,46.0,1.0,South,5.0
+ORD00649,books,18.3,3,,5.0,South,0.0
+ORD00268,Home & Garden,39.15,3,18.0,5.0,West,15.0
+ORD00360,home & garden,53.98,3,49.0,5.0,South,0.0
+ORD00223,Sports,34.45,4,42.0,4.0,,0.0
+ORD00542,home & garden,59.0,4,50.0,5.0,East,10.0
+ORD00736,sports,436.59,4,55.0,4.0,East,0.0
+ORD00567,Books,22.77,1,31.0,5.0,East,5.0
+ORD00393,Books,18.94,2,34.0,4.0,East,0.0
+ORD00205,books,19.98,1,36.0,3.0,South,0.0
+ORD00756,sports,14.47,2,46.0,2.0,West,0.0
+ORD00712,ELECTRONICS,314.23,2,,2.0,South,0.0
+ORD00628,sports,63.53,1,30.0,5.0,East,15.0
+ORD00551,Clothing,49.44,1,36.0,1.0,West,20.0
+ORD00061,Clothing,40.07,3,47.0,,,0.0
+ORD00181,books,21.09,6,56.0,,West,0.0
+ORD00743,Electronics,154.43,4,45.0,4.0,South,0.0
+ORD00083,Books,10.5,1,59.0,2.0,North,0.0
+ORD00124,Clothing,42.98,5,46.0,,South,5.0
+ORD00513,Clothing,16.75,3,35.0,3.0,South,5.0
+ORD00638,Clothing,31.4,4,44.0,2.0,North,15.0
+ORD00077,Home & Garden,75.51,1,29.0,5.0,West,0.0
+ORD00184,Sports,52.5,3,41.0,1.0,West,0.0
+ORD00168,sports,56.49,5,41.0,2.0,West,5.0
+ORD00495,electronics,118.31,3,19.0,5.0,West,0.0
+ORD00517,sports,45.67,1,31.0,1.0,North,0.0
+ORD00355,books,14.86,3,20.0,2.0,North,0.0
+ORD00691,books,24.1,3,46.0,4.0,West,
+ORD00165,Home & Garden,73.36,4,23.0,4.0,South,0.0
+ORD00745,ELECTRONICS,2561.78,4,50.0,4.0,South,20.0
+ORD00643,CLOTHING,51.51,1,60.0,2.0,North,0.0
+ORD00782,ELECTRONICS,107.81,3,48.0,,East,5.0
+ORD00115,home & garden,65.39,5,38.0,3.0,North,5.0
+ORD00170,Home & Garden,30.4,1,38.0,1.0,North,5.0
+ORD00198,CLOTHING,48.28,3,19.0,5.0,North,0.0
+ORD00717,home & garden,66.72,5,35.0,5.0,South,0.0
+ORD00218,sports,65.63,5,28.0,,North,15.0
+ORD00211,Home & Garden,68.95,3,35.0,,East,0.0
+ORD00617,clothing,40.59,2,25.0,2.0,West,10.0
+ORD00374,electronics,49.52,1,28.0,5.0,West,0.0
+ORD00307,clothing,44.07,4,47.0,3.0,South,5.0
+ORD00569,electronics,220.23,1,19.0,5.0,East,0.0
+ORD00054,CLOTHING,26.8,1,45.0,3.0,West,0.0
+ORD00399,Home & Garden,61.1,4,27.0,4.0,East,20.0
+ORD00376,Electronics,76.64,5,43.0,3.0,South,0.0
+ORD00407,home & garden,93.09,3,38.0,2.0,South,15.0
+ORD00420,Clothing,24.84,4,24.0,3.0,West,0.0
+ORD00433,Sports,21.33,4,36.0,5.0,West,0.0
+ORD00525,Electronics,384.88,3,55.0,1.0,South,5.0
+ORD00533,clothing,40.05,2,36.0,1.0,North,10.0
+ORD00382,Sports,41.28,4,25.0,2.0,South,5.0
+ORD00793,home & garden,93.95,4,30.0,1.0,,0.0
+ORD00147,Home & Garden,37.94,2,45.0,1.0,,15.0
+ORD00279,Books,22.65,2,34.0,1.0,North,0.0
+ORD00254,electronics,104.19,1,28.0,3.0,East,0.0
+ORD00464,home & garden,84.49,3,36.0,4.0,East,20.0
+ORD00053,sports,47.33,3,47.0,1.0,East,10.0
+ORD00774,CLOTHING,31.85,3,38.0,5.0,North,0.0
+ORD00631,Electronics,266.13,4,18.0,3.0,East,0.0
+ORD00230,ELECTRONICS,176.41,1,42.0,3.0,West,20.0
+ORD00434,books,24.73,3,21.0,2.0,East,0.0
+ORD00146,home & garden,51.58,4,32.0,2.0,West,0.0
+ORD00742,ELECTRONICS,208.95,1,50.0,1.0,East,15.0
+ORD00700,Home & Garden,38.21,3,29.0,4.0,North,0.0
+ORD00679,Electronics,92.82,3,45.0,3.0,South,0.0
+ORD00086,electronics,188.54,1,35.0,4.0,South,5.0
+ORD00219,Books,27.33,1,30.0,2.0,South,0.0
+ORD00296,books,17.99,2,31.0,,West,15.0
+ORD00636,books,21.16,3,32.0,4.0,South,
+ORD00044,home & garden,70.94,4,37.0,3.0,South,15.0
+ORD00174,books,16.45,3,35.0,5.0,,15.0
+ORD00301,Electronics,232.48,7,38.0,4.0,North,0.0
+ORD00573,electronics,242.94,2,45.0,2.0,West,0.0
+ORD00395,books,21.92,5,25.0,3.0,West,0.0
+ORD00139,Sports,22.99,4,41.0,3.0,North,5.0
+ORD00162,clothing,32.24,3,37.0,2.0,West,0.0
+ORD00463,clothing,33.93,2,34.0,4.0,West,0.0
+ORD00516,Books,15.98,4,56.0,4.0,North,20.0
+ORD00622,Sports,56.36,1,40.0,1.0,North,0.0
+ORD00473,Home & Garden,68.99,4,32.0,4.0,West,0.0
+ORD00280,electronics,260.79,2,53.0,1.0,West,
+ORD00571,books,22.5,1,54.0,2.0,South,15.0
+ORD00203,Electronics,197.14,3,18.0,5.0,East,5.0
+ORD00009,home & garden,75.9,4,,,East,0.0
+ORD00668,home & garden,39.19,1,46.0,5.0,North,0.0
+ORD00353,Books,19.35,2,18.0,,West,10.0
+ORD00262,ELECTRONICS,237.3,3,,3.0,North,15.0
+ORD00270,Clothing,43.42,3,32.0,5.0,,5.0
+ORD00398,books,17.68,1,47.0,4.0,East,0.0
+ORD00163,Clothing,34.31,2,31.0,4.0,South,0.0
+ORD00285,Clothing,39.07,3,49.0,1.0,West,0.0
+ORD00576,books,23.0,3,48.0,4.0,North,
+ORD00461,Books,21.82,3,33.0,5.0,North,0.0
+ORD00591,Books,23.45,2,32.0,1.0,East,10.0
+ORD00565,home & garden,70.0,3,33.0,3.0,East,0.0
+ORD00339,CLOTHING,22.74,6,60.0,4.0,East,0.0
+ORD00318,books,20.4,5,35.0,2.0,North,5.0
+ORD00548,CLOTHING,37.82,10,18.0,,North,0.0
+ORD00099,books,11.25,2,42.0,4.0,North,0.0
+ORD00243,Home & Garden,17.34,4,24.0,4.0,East,15.0
+ORD00291,home & garden,40.99,2,36.0,4.0,West,0.0
+ORD00767,CLOTHING,37.86,1,31.0,1.0,West,5.0
+ORD00607,clothing,36.76,3,18.0,4.0,South,0.0
+ORD00771,Home & Garden,56.78,6,38.0,2.0,West,0.0
+ORD00315,Books,17.22,2,42.0,5.0,North,15.0
+ORD00394,home & garden,64.49,5,32.0,,North,15.0
+ORD00071,Sports,40.79,5,34.0,2.0,East,0.0
+ORD00166,Books,18.38,3,54.0,3.0,South,0.0
+ORD00161,books,15.37,1,56.0,5.0,West,0.0
+ORD00130,Books,22.24,2,54.0,3.0,South,0.0
+ORD00330,Clothing,32.08,2,42.0,2.0,West,0.0
+ORD00136,sports,60.64,6,18.0,2.0,South,0.0
+ORD00320,sports,53.02,1,53.0,3.0,North,0.0
+ORD00016,sports,43.75,2,40.0,2.0,South,0.0
+ORD00113,home & garden,47.2,5,35.0,,West,0.0
+ORD00007,ELECTRONICS,191.02,2,,5.0,West,0.0
+ORD00195,books,20.47,6,39.0,2.0,South,0.0
+ORD00510,Home & Garden,37.91,4,32.0,2.0,East,0.0
+ORD00173,home & garden,76.42,5,32.0,1.0,North,0.0
+ORD00294,Books,18.52,3,41.0,5.0,East,0.0
+ORD00758,home & garden,39.73,3,54.0,,East,20.0
+ORD00639,clothing,24.09,6,34.0,1.0,South,10.0
+ORD00536,Electronics,176.16,3,22.0,,South,5.0
+ORD00067,Sports,21.47,1,42.0,2.0,West,20.0
+ORD00356,clothing,23.15,1,43.0,3.0,West,0.0
+ORD00784,Books,18.49,4,,1.0,South,15.0
+ORD00204,Sports,61.21,1,47.0,4.0,North,0.0
+ORD00390,CLOTHING,42.65,3,46.0,4.0,West,0.0
+ORD00497,CLOTHING,23.48,4,24.0,1.0,South,0.0
+ORD00479,Clothing,44.39,2,37.0,1.0,North,0.0
+ORD00448,ELECTRONICS,239.48,6,53.0,,North,0.0
+ORD00194,CLOTHING,34.44,1,43.0,,East,10.0
+ORD00304,Books,22.36,1,30.0,5.0,East,0.0
+ORD00633,books,30.92,5,29.0,2.0,North,15.0
+ORD00728,Books,15.11,1,42.0,4.0,North,10.0
+ORD00347,Electronics,245.93,2,46.0,5.0,West,0.0
+ORD00199,ELECTRONICS,298.63,3,51.0,1.0,East,0.0
+ORD00154,Sports,54.19,2,46.0,3.0,South,
+ORD00410,sports,35.94,1,,3.0,East,0.0
+ORD00003,CLOTHING,35.38,1,42.0,2.0,South,0.0
+ORD00626,home & garden,74.4,4,22.0,3.0,South,0.0
+ORD00396,Home & Garden,56.35,4,32.0,3.0,East,0.0
+ORD00447,Books,14.59,3,42.0,,East,0.0
+ORD00358,ELECTRONICS,252.32,5,,4.0,East,5.0
+ORD00276,books,16.32,1,73.0,2.0,North,20.0
+ORD00266,books,15.11,3,29.0,3.0,West,0.0
+ORD00237,books,17.53,1,34.0,1.0,North,20.0
+ORD00229,home & garden,42.7,6,43.0,,North,0.0
+ORD00357,Books,27.49,6,33.0,3.0,West,0.0
+ORD00670,electronics,221.17,2,34.0,5.0,West,0.0
+ORD00663,Home & Garden,72.71,1,47.0,3.0,South,5.0
+ORD00588,Sports,61.27,7,40.0,4.0,North,10.0
+ORD00373,books,15.65,5,48.0,2.0,North,0.0
+ORD00648,home & garden,71.08,4,47.0,5.0,North,15.0
+ORD00549,electronics,260.94,1,35.0,,East,0.0
+ORD00490,books,24.22,5,29.0,4.0,North,0.0
+ORD00116,sports,51.52,2,41.0,5.0,West,0.0
+ORD00222,books,8.15,4,34.0,1.0,East,10.0
+ORD00105,sports,42.9,2,65.0,5.0,South,0.0
+ORD00658,Home & Garden,52.88,1,52.0,5.0,South,0.0
+ORD00200,Books,18.41,3,62.0,5.0,East,5.0
+ORD00796,sports,48.47,2,35.0,2.0,West,0.0
+ORD00705,sports,32.17,4,29.0,3.0,North,0.0
+ORD00342,books,23.3,3,,1.0,South,0.0
+ORD00720,Electronics,83.62,3,30.0,3.0,West,0.0
+ORD00437,books,22.28,2,,2.0,East,0.0
+ORD00627,Books,256.77,2,23.0,3.0,East,10.0
+ORD00682,Sports,61.44,6,44.0,5.0,East,0.0
+ORD00432,ELECTRONICS,85.41,1,50.0,,South,5.0
+ORD00391,Home & Garden,27.65,7,20.0,4.0,North,0.0
+ORD00552,books,11.28,2,18.0,5.0,,0.0
+ORD00371,Home & Garden,89.3,8,36.0,2.0,East,0.0
+ORD00629,books,20.09,4,32.0,4.0,East,0.0
+ORD00287,sports,34.25,1,29.0,4.0,West,20.0
+ORD00034,Electronics,217.46,4,27.0,4.0,North,0.0
+ORD00540,books,22.53,2,45.0,3.0,West,0.0
+ORD00474,sports,45.24,5,,4.0,South,5.0
+ORD00277,sports,46.53,6,56.0,1.0,East,0.0
+ORD00014,Electronics,280.65,2,,4.0,West,15.0
+ORD00601,home & garden,56.47,2,34.0,5.0,South,0.0
+ORD00319,books,17.34,4,39.0,2.0,North,0.0
+ORD00440,CLOTHING,23.32,3,29.0,2.0,North,0.0
+ORD00594,Books,12.28,4,30.0,5.0,West,0.0
+ORD00523,Electronics,179.3,3,43.0,1.0,West,0.0
+ORD00098,books,17.04,4,47.0,1.0,East,0.0
+ORD00729,home & garden,51.39,5,51.0,,North,15.0
+ORD00348,books,22.28,3,30.0,5.0,West,
+ORD00539,books,20.2,1,32.0,5.0,South,10.0
+ORD00094,Electronics,362.07,4,39.0,4.0,South,0.0
+ORD00031,electronics,239.4,5,32.0,1.0,West,0.0
+ORD00711,Electronics,194.43,6,52.0,,West,0.0
+ORD00333,Home & Garden,29.94,4,42.0,3.0,North,0.0
+ORD00564,CLOTHING,22.74,1,30.0,,East,10.0
+ORD00484,electronics,196.98,6,45.0,1.0,South,0.0
+ORD00175,sports,35.23,3,23.0,5.0,West,15.0
+ORD00697,Books,14.44,2,53.0,,West,0.0
+ORD00766,books,19.94,3,32.0,2.0,West,0.0
+ORD00281,Home & Garden,45.28,4,18.0,5.0,South,5.0
+ORD00550,books,19.72,1,59.0,,North,0.0
+ORD00106,Home & Garden,37.04,5,66.0,1.0,East,0.0
+ORD00267,home & garden,53.88,2,60.0,3.0,South,0.0
+ORD00472,Books,17.29,2,36.0,1.0,East,0.0
+ORD00436,Books,20.34,2,46.0,5.0,East,0.0
+ORD00251,Sports,38.06,1,35.0,1.0,East,0.0
+ORD00377,ELECTRONICS,150.99,3,36.0,,East,15.0
+ORD00762,sports,52.78,3,49.0,4.0,South,10.0
+ORD00378,Sports,48.1,3,,4.0,East,0.0
+ORD00389,sports,49.9,2,46.0,3.0,East,0.0
+ORD00684,ELECTRONICS,230.6,1,18.0,4.0,East,0.0
+ORD00008,sports,59.66,1,45.0,,East,0.0
+ORD00327,Home & Garden,42.55,3,24.0,3.0,West,0.0
+ORD00235,books,21.42,2,,5.0,North,0.0
+ORD00012,Electronics,124.98,2,32.0,1.0,South,0.0
+ORD00794,home & garden,74.88,1,31.0,3.0,South,0.0
+ORD00681,Books,21.9,1,28.0,4.0,North,0.0
+ORD00652,books,21.64,7,18.0,2.0,North,0.0
+ORD00521,Clothing,31.48,4,51.0,4.0,East,0.0
+ORD00528,Electronics,206.75,4,,1.0,North,0.0
+ORD00467,Sports,16.28,1,36.0,2.0,South,0.0
+ORD00209,books,23.85,2,46.0,,South,15.0
+ORD00647,Clothing,41.45,6,30.0,,East,0.0
+ORD00701,Sports,50.55,1,20.0,3.0,West,5.0
+ORD00213,Electronics,230.28,2,18.0,1.0,East,0.0
+ORD00597,Electronics,230.47,1,18.0,5.0,East,10.0
+ORD00445,clothing,29.2,1,19.0,2.0,West,0.0
+ORD00537,electronics,191.67,3,34.0,5.0,South,0.0
+ORD00101,home & garden,70.92,4,36.0,2.0,West,20.0
+ORD00310,electronics,350.35,3,41.0,4.0,North,20.0
+ORD00422,CLOTHING,31.79,3,47.0,3.0,West,0.0
+ORD00597,Electronics,230.47,1,18.0,5.0,East,10.0
+ORD00055,Clothing,18.65,3,,5.0,South,0.0
+ORD00421,Electronics,214.69,4,,3.0,East,15.0
+ORD00068,electronics,57.39,2,51.0,,West,0.0
+ORD00041,books,14.83,5,41.0,2.0,East,0.0
+ORD00085,Books,12.9,1,52.0,4.0,West,0.0
+ORD00616,Clothing,46.8,2,54.0,5.0,South,
+ORD00400,clothing,40.48,6,,4.0,North,10.0
+ORD00466,sports,63.1,3,46.0,4.0,East,0.0
+ORD00541,books,18.55,1,18.0,5.0,West,15.0
+ORD00427,books,16.95,2,39.0,1.0,East,0.0
+ORD00429,sports,55.63,2,47.0,1.0,East,0.0
+ORD00417,books,20.86,2,26.0,3.0,East,0.0
+ORD00600,clothing,34.37,4,18.0,2.0,East,0.0
+ORD00134,electronics,192.66,1,28.0,3.0,West,5.0
+ORD00196,electronics,321.72,2,51.0,5.0,East,10.0
+ORD00676,Clothing,44.02,5,33.0,3.0,North,0.0
+ORD00216,Electronics,212.8,3,26.0,5.0,West,0.0
+ORD00284,Books,18.12,4,24.0,1.0,East,0.0
+ORD00111,Books,8.32,3,44.0,,East,0.0
+ORD00710,Electronics,216.55,4,53.0,4.0,South,0.0
+ORD00732,Electronics,293.88,3,,3.0,North,
+ORD00499,clothing,21.69,3,43.0,4.0,North,10.0
+ORD00290,clothing,9.5,1,53.0,4.0,North,0.0
+ORD00388,Clothing,26.2,1,72.0,,East,0.0
+ORD00359,Electronics,249.26,4,32.0,3.0,East,10.0
+ORD00406,Books,16.5,5,30.0,2.0,West,0.0
+ORD00364,books,10.38,3,18.0,,East,0.0
+ORD00609,home & garden,78.41,5,,,South,0.0
+ORD00112,electronics,411.84,1,31.0,,West,10.0
+ORD00102,sports,52.07,1,33.0,5.0,East,0.0
+ORD00414,home & garden,66.6,3,33.0,4.0,West,10.0
+ORD00190,home & garden,56.24,4,,,West,0.0
+ORD00725,Sports,51.94,3,40.0,5.0,South,0.0
+ORD00562,sports,49.91,1,29.0,,North,0.0
+ORD00052,sports,31.1,1,41.0,5.0,West,0.0
+ORD00028,home & garden,52.99,5,53.0,2.0,North,0.0
+ORD00065,Electronics,299.6,3,32.0,2.0,West,5.0
+ORD00624,Electronics,284.1,1,,1.0,East,0.0
+ORD00715,Clothing,25.07,4,33.0,2.0,East,5.0
+ORD00308,sports,47.09,1,37.0,2.0,North,20.0
+ORD00386,CLOTHING,42.6,5,18.0,,North,0.0
+ORD00354,Home & Garden,73.76,4,,2.0,West,0.0
+ORD00595,sports,56.01,3,36.0,4.0,East,0.0
+ORD00159,Sports,50.72,5,36.0,4.0,North,0.0
+ORD00186,books,18.25,2,34.0,2.0,West,0.0
+ORD00244,Books,16.71,1,21.0,,North,0.0
+ORD00761,books,13.12,5,40.0,3.0,East,20.0
+ORD00731,electronics,313.69,1,47.0,3.0,West,10.0
+ORD00157,books,18.3,3,32.0,3.0,North,15.0
+ORD00126,Books,9.84,8,,2.0,West,0.0
+ORD00322,books,26.27,1,62.0,1.0,East,0.0
+ORD00634,Clothing,39.61,2,,,North,5.0
+ORD00212,Electronics,192.88,1,53.0,,West,0.0
+ORD00103,CLOTHING,15.65,5,34.0,3.0,,0.0
+ORD00554,books,12.63,1,29.0,1.0,West,0.0
+ORD00520,ELECTRONICS,199.29,2,29.0,3.0,North,20.0
+ORD00724,Books,16.11,1,,2.0,East,0.0
+ORD00228,sports,37.7,2,49.0,,East,15.0
+ORD00746,sports,74.4,3,43.0,5.0,South,20.0
+ORD00182,Books,19.46,2,18.0,4.0,South,0.0
+ORD00570,Books,11.59,2,58.0,4.0,North,20.0
+ORD00696,sports,40.91,2,24.0,3.0,North,0.0
+ORD00197,Sports,39.54,4,37.0,,North,0.0
+ORD00462,sports,56.94,4,40.0,5.0,East,0.0
+ORD00451,books,25.39,1,20.0,5.0,West,0.0
+ORD00777,CLOTHING,30.77,3,56.0,5.0,North,0.0
+ORD00755,Sports,60.69,4,42.0,,West,0.0
+ORD00486,Sports,59.33,5,33.0,,East,5.0
+ORD00050,sports,59.23,2,36.0,4.0,East,5.0
+ORD00415,Books,137.19,5,,,East,10.0
+ORD00366,home & garden,56.01,1,33.0,1.0,South,0.0
+ORD00534,books,17.25,2,,5.0,North,0.0
+ORD00234,clothing,46.55,1,34.0,5.0,East,
+ORD00489,Sports,57.75,1,36.0,3.0,West,0.0
+ORD00401,Clothing,52.25,4,42.0,3.0,West,0.0
+ORD00438,Home & Garden,29.16,4,,3.0,North,0.0
+ORD00527,electronics,135.47,6,58.0,3.0,South,0.0
+ORD00368,electronics,196.07,1,32.0,4.0,South,0.0
+ORD00151,books,19.3,4,,3.0,West,10.0
+ORD00769,clothing,50.7,3,38.0,1.0,,0.0
+ORD00785,clothing,23.41,3,,4.0,North,5.0
+ORD00029,ELECTRONICS,137.52,3,23.0,2.0,North,15.0
+ORD00238,sports,38.86,3,,,East,20.0
+ORD00768,Electronics,189.6,5,29.0,5.0,North,0.0
+ORD00323,Sports,57.8,3,28.0,1.0,North,0.0
+ORD00759,Clothing,46.53,1,22.0,3.0,,0.0
+ORD00689,Home & Garden,80.86,2,42.0,5.0,North,0.0
+ORD00379,books,16.45,3,35.0,,East,0.0
+ORD00558,Electronics,161.01,2,40.0,1.0,West,0.0
+ORD00515,home & garden,60.57,1,36.0,2.0,South,0.0
+ORD00030,Books,14.28,2,43.0,3.0,South,0.0
+ORD00790,Books,17.66,4,42.0,2.0,West,
+ORD00350,Clothing,32.71,3,50.0,3.0,West,0.0
+ORD00764,sports,74.98,4,25.0,2.0,East,20.0
+ORD00612,sports,60.77,3,,5.0,South,10.0
+ORD00051,Electronics,289.32,6,51.0,,South,0.0
+ORD00507,sports,42.27,1,47.0,4.0,,0.0
+ORD00036,home & garden,76.03,1,53.0,5.0,South,0.0
+ORD00078,books,12.9,1,40.0,5.0,,0.0
+ORD00013,home & garden,45.22,2,33.0,3.0,East,0.0
+ORD00058,Clothing,40.07,8,26.0,3.0,West,0.0
+ORD00575,Sports,46.66,2,46.0,4.0,East,0.0
+ORD00233,home & garden,81.3,6,30.0,1.0,South,0.0
+ORD00620,Books,13.18,3,41.0,3.0,East,15.0
+ORD00698,Clothing,26.47,2,55.0,5.0,East,0.0
+ORD00412,sports,47.21,3,42.0,1.0,West,15.0
+ORD00478,ELECTRONICS,202.25,3,36.0,4.0,North,0.0
+ORD00193,Home & Garden,47.7,5,34.0,2.0,North,0.0
+ORD00384,home & garden,30.45,5,41.0,2.0,East,0.0
+ORD00404,ELECTRONICS,262.32,6,37.0,4.0,South,0.0
+ORD00590,Sports,48.44,4,32.0,1.0,South,0.0
+ORD00045,electronics,136.58,4,59.0,,North,15.0
+ORD00487,Sports,50.36,1,39.0,,South,0.0
+ORD00024,Books,15.22,2,18.0,1.0,West,0.0
+ORD00471,books,12.11,3,41.0,2.0,South,5.0
+ORD00256,Home & Garden,75.47,5,18.0,1.0,South,0.0
+ORD00560,Clothing,51.34,3,50.0,2.0,South,0.0
+ORD00664,Home & Garden,44.78,3,24.0,3.0,West,0.0
+ORD00741,Home & Garden,32.9,3,53.0,1.0,North,0.0
+ORD00491,Home & Garden,93.45,1,43.0,4.0,East,10.0
+ORD00547,Books,18.95,1,46.0,4.0,South,5.0
+ORD00246,Books,11.71,5,45.0,4.0,West,0.0
+ORD00122,electronics,91.93,3,31.0,3.0,East,20.0
+ORD00578,Sports,33.87,2,31.0,2.0,East,0.0
+ORD00206,Electronics,245.1,2,35.0,4.0,North,0.0
+ORD00176,sports,40.96,2,,4.0,West,0.0
+ORD00662,Clothing,19.08,1,,,West,0.0
+ORD00000,Electronics,309.74,1,34.0,3.0,West,0.0
+ORD00226,sports,33.91,5,45.0,,South,20.0
+ORD00772,sports,72.51,7,,3.0,West,0.0
+ORD00249,sports,66.35,1,31.0,1.0,East,15.0
+ORD00469,ELECTRONICS,288.76,1,22.0,1.0,,0.0
+ORD00108,sports,29.21,3,38.0,,East,0.0
+ORD00426,books,23.83,1,28.0,3.0,South,0.0
+ORD00005,home & garden,44.91,1,44.0,1.0,West,0.0
+ORD00260,ELECTRONICS,122.39,4,31.0,4.0,North,0.0
+ORD00144,Sports,29.14,2,36.0,3.0,North,0.0
+ORD00313,Books,14.84,6,42.0,2.0,West,10.0
+ORD00596,CLOTHING,45.22,5,37.0,1.0,West,0.0
+ORD00059,CLOTHING,630.07,1,34.0,5.0,South,0.0
+ORD00345,home & garden,59.84,4,32.0,3.0,North,0.0
+ORD00047,books,18.79,4,34.0,2.0,South,0.0
+ORD00709,Books,18.53,3,30.0,2.0,South,0.0
+ORD00302,sports,44.75,3,36.0,5.0,North,0.0
+ORD00656,Sports,35.27,4,39.0,3.0,South,0.0
+ORD00632,Sports,50.98,2,48.0,5.0,South,0.0
+ORD00286,books,18.75,3,25.0,1.0,West,0.0
+ORD00733,Electronics,209.39,1,57.0,1.0,East,0.0
+ORD00695,sports,52.46,2,18.0,5.0,South,5.0
+ORD00312,Sports,40.93,4,40.0,4.0,South,0.0
+ORD00791,Electronics,246.8,3,44.0,,South,15.0
+ORD00789,Electronics,272.64,5,36.0,3.0,North,10.0
+ORD00678,Books,22.4,2,18.0,3.0,North,15.0
+ORD00459,Books,9.22,2,33.0,2.0,West,0.0
+ORD00713,home & garden,64.8,4,28.0,5.0,South,0.0
+ORD00460,Home & Garden,73.96,7,47.0,,South,0.0
+ORD00383,home & garden,64.77,1,52.0,5.0,North,0.0
+ORD00017,sports,35.23,3,42.0,4.0,South,0.0
+ORD00654,sports,49.58,1,30.0,,West,
+ORD00042,ELECTRONICS,213.74,6,42.0,4.0,South,10.0
+ORD00716,Sports,53.74,1,18.0,,South,0.0
+ORD00751,Clothing,22.52,2,22.0,1.0,West,0.0
+ORD00723,Books,19.5,3,27.0,1.0,East,0.0
+ORD00781,Clothing,35.17,1,27.0,1.0,South,0.0
+ORD00511,Books,14.98,5,42.0,3.0,North,
+ORD00076,electronics,343.92,1,36.0,3.0,South,5.0
+ORD00141,clothing,24.77,4,23.0,1.0,North,0.0
+ORD00770,Books,4.52,4,24.0,1.0,South,0.0
+ORD00585,Clothing,34.41,5,27.0,,North,
+ORD00687,sports,31.03,3,36.0,5.0,,0.0
+ORD00152,Clothing,43.89,1,,1.0,West,0.0
+ORD00032,Electronics,115.87,3,39.0,5.0,East,0.0
+ORD00015,sports,62.85,2,29.0,,West,5.0
+ORD00435,Home & Garden,59.94,4,31.0,,South,0.0
+ORD00498,Clothing,31.31,1,65.0,5.0,West,0.0
+ORD00619,Home & Garden,48.81,3,30.0,,East,0.0
+ORD00505,ELECTRONICS,247.93,1,47.0,5.0,North,0.0
+ORD00403,Home & Garden,69.91,2,30.0,3.0,North,0.0
+ORD00659,books,14.51,3,56.0,5.0,West,10.0
+ORD00450,Home & Garden,29.73,1,18.0,3.0,South,0.0
+ORD00035,Home & Garden,62.33,6,45.0,1.0,,5.0
+ORD00225,books,24.3,3,18.0,3.0,South,5.0
+ORD00172,electronics,133.43,2,,2.0,East,10.0
+ORD00241,clothing,46.62,2,18.0,2.0,West,0.0
+ORD00529,clothing,64.13,5,40.0,2.0,West,0.0
+ORD00343,home & garden,66.12,4,29.0,3.0,East,0.0
+ORD00156,Clothing,38.23,1,39.0,3.0,East,0.0
+ORD00730,clothing,3.99,4,42.0,4.0,South,0.0
+ORD00718,sports,60.79,3,29.0,2.0,,15.0
+ORD00721,CLOTHING,39.39,4,41.0,5.0,West,5.0
+ORD00506,home & garden,53.51,1,56.0,1.0,West,0.0
+ORD00797,clothing,38.38,2,34.0,3.0,South,5.0
+ORD00555,CLOTHING,34.71,4,40.0,,West,
+ORD00215,electronics,160.19,2,44.0,5.0,East,0.0
+ORD00208,books,27.59,4,52.0,5.0,South,0.0
+ORD00064,ELECTRONICS,294.33,3,57.0,1.0,South,0.0
+ORD00010,Electronics,236.11,7,,1.0,North,0.0
+ORD00623,Clothing,37.69,3,37.0,5.0,North,
+ORD00799,CLOTHING,35.67,1,45.0,3.0,East,15.0
+ORD00178,electronics,242.68,2,36.0,4.0,West,15.0
+ORD00252,books,20.17,1,,,South,0.0
+ORD00605,Clothing,22.36,3,18.0,1.0,East,0.0
+ORD00603,Electronics,221.85,2,49.0,2.0,East,0.0
+ORD00261,Clothing,51.73,2,38.0,1.0,West,0.0
+ORD00100,Sports,42.68,4,44.0,1.0,South,10.0
+ORD00167,Books,26.89,2,50.0,1.0,East,0.0
+ORD00577,Books,23.8,2,48.0,4.0,East,0.0
+ORD00314,electronics,217.17,2,40.0,3.0,South,0.0
+ORD00518,sports,50.93,1,,2.0,North,5.0
+ORD00708,CLOTHING,50.58,2,52.0,3.0,North,0.0
+ORD00661,Clothing,25.96,1,47.0,4.0,West,0.0
+ORD00644,Books,19.43,8,,2.0,West,10.0
+ORD00446,Books,29.99,2,48.0,3.0,South,5.0
+ORD00754,CLOTHING,46.28,5,,1.0,North,0.0
+ORD00367,clothing,20.83,2,31.0,2.0,,
+ORD00145,books,12.29,1,40.0,4.0,North,20.0
+ORD00362,Sports,56.26,2,43.0,4.0,West,0.0
+ORD00660,Books,26.18,2,47.0,5.0,North,20.0
+ORD00719,sports,58.44,1,,5.0,East,10.0
+ORD00748,home & garden,51.06,3,26.0,3.0,North,0.0
+ORD00321,Electronics,97.04,1,18.0,3.0,West,0.0
+ORD00185,Sports,39.3,5,56.0,1.0,West,0.0
+ORD00653,Home & Garden,82.18,4,25.0,4.0,East,5.0
+ORD00132,home & garden,57.14,4,,5.0,East,0.0
+ORD00630,home & garden,2.49,5,66.0,,North,0.0
+ORD00119,Books,17.33,1,,2.0,South,5.0
+ORD00798,clothing,42.13,5,46.0,2.0,East,0.0
+ORD00038,home & garden,70.2,2,18.0,,North,10.0
+ORD00493,ELECTRONICS,257.17,2,42.0,1.0,North,10.0
+ORD00747,CLOTHING,18.03,1,42.0,1.0,,0.0
+ORD00338,Home & Garden,62.04,1,18.0,,South,0.0
+ORD00084,home & garden,22.16,2,33.0,1.0,South,0.0
+ORD00224,Electronics,186.26,3,42.0,1.0,South,0.0
+ORD00019,sports,56.06,4,42.0,4.0,West,0.0
+ORD00072,Electronics,242.84,4,43.0,1.0,East,0.0
+ORD00418,home & garden,77.09,5,52.0,4.0,East,0.0
+ORD00075,Electronics,249.9,4,55.0,1.0,South,0.0
+ORD00380,Home & Garden,54.39,4,35.0,1.0,West,10.0
+ORD00385,CLOTHING,21.97,3,38.0,3.0,South,0.0
+ORD00452,Books,27.08,2,30.0,2.0,West,
+ORD00264,Sports,51.32,5,41.0,1.0,South,0.0
+ORD00040,Electronics,249.57,3,37.0,5.0,East,5.0
+ORD00428,clothing,19.9,2,42.0,,South,0.0
+ORD00160,sports,30.62,2,28.0,4.0,North,0.0
+ORD00110,Home & Garden,55.24,1,36.0,5.0,South,0.0
+ORD00303,Home & Garden,49.56,1,32.0,5.0,West,0.0
+ORD00775,CLOTHING,52.34,4,35.0,,East,0.0
+ORD00048,Electronics,207.31,5,35.0,3.0,North,0.0
+ORD00509,sports,49.34,5,37.0,2.0,South,0.0
+ORD00018,sports,47.73,2,29.0,,North,
+ORD00043,Electronics,255.84,4,31.0,2.0,West,0.0
+ORD00273,home & garden,65.61,4,51.0,,West,0.0
+ORD00443,home & garden,62.25,5,,2.0,East,0.0
+ORD00090,Electronics,221.39,2,44.0,3.0,West,20.0
+ORD00275,sports,47.21,3,37.0,2.0,West,10.0
+ORD00672,Sports,54.49,2,54.0,5.0,South,0.0
+ORD00114,sports,41.86,5,40.0,,North,5.0
+ORD00328,Sports,42.51,2,26.0,3.0,East,15.0
+ORD00580,Books,12.87,5,39.0,,South,0.0
+ORD00465,Books,12.4,2,37.0,2.0,West,
+ORD00727,CLOTHING,35.44,4,38.0,5.0,West,20.0
+ORD00131,Sports,64.36,2,46.0,2.0,North,0.0
+ORD00001,Sports,55.08,3,33.0,,West,0.0
+ORD00699,Books,19.46,3,33.0,2.0,North,0.0
+ORD00227,clothing,6.68,3,38.0,1.0,West,0.0
+ORD00690,Books,19.07,5,37.0,2.0,East,10.0
+ORD00693,home & garden,68.58,2,44.0,4.0,South,0.0
+ORD00133,sports,33.9,3,27.0,3.0,East,0.0
+ORD00735,clothing,43.3,2,38.0,5.0,East,10.0
+ORD00248,clothing,38.82,4,46.0,,,5.0
+ORD00283,sports,43.89,2,40.0,3.0,North,20.0
+ORD00496,Sports,36.14,7,36.0,2.0,North,0.0
+ORD00680,books,22.17,6,35.0,1.0,South,0.0
+ORD00335,Clothing,5.24,5,30.0,4.0,East,0.0
+ORD00439,books,22.47,6,34.0,,South,0.0
+ORD00263,CLOTHING,37.71,3,34.0,,East,0.0
+ORD00142,Electronics,256.67,2,53.0,5.0,South,0.0
+ORD00245,home & garden,55.96,2,,1.0,West,0.0
+ORD00027,ELECTRONICS,122.53,4,46.0,5.0,North,0.0
+ORD00441,ELECTRONICS,212.77,5,25.0,4.0,West,0.0
+ORD00138,clothing,16.29,7,19.0,1.0,North,15.0
+ORD00363,Clothing,24.56,2,38.0,1.0,,0.0
+ORD00089,CLOTHING,38.81,2,18.0,1.0,East,20.0
+ORD00023,Clothing,41.63,1,24.0,,East,0.0
+ORD00608,electronics,100.98,3,57.0,5.0,West,5.0
+ORD00079,ELECTRONICS,98.33,3,,3.0,East,0.0
+ORD00125,electronics,195.61,6,25.0,,West,0.0
+ORD00704,Sports,51.62,3,51.0,4.0,North,0.0
+ORD00242,ELECTRONICS,231.07,6,,1.0,West,10.0
+ORD00370,Books,24.34,3,,5.0,East,0.0
+ORD00683,Books,19.17,1,51.0,4.0,South,0.0
+ORD00326,CLOTHING,25.9,4,45.0,,West,0.0
+ORD00579,Clothing,37.33,2,27.0,4.0,North,0.0
+ORD00657,Sports,43.62,3,58.0,5.0,West,0.0
+ORD00504,Sports,38.07,8,20.0,5.0,East,0.0
+ORD00408,ELECTRONICS,173.69,7,30.0,1.0,South,0.0
+ORD00615,books,19.24,2,37.0,3.0,West,0.0
+ORD00081,electronics,96.77,2,30.0,4.0,North,0.0
+ORD00468,home & garden,73.15,9,25.0,,South,0.0
+ORD00231,clothing,34.35,3,41.0,2.0,West,0.0
+ORD00501,Home & Garden,67.01,6,34.0,3.0,South,0.0
+ORD00037,electronics,232.68,1,30.0,,North,5.0
+ORD00140,Electronics,213.35,4,56.0,2.0,South,0.0
+ORD00546,electronics,185.68,4,,5.0,East,20.0
+ORD00637,clothing,50.41,9,29.0,2.0,South,10.0
+ORD00236,Clothing,39.69,4,52.0,,North,0.0
+ORD00416,home & garden,76.15,2,39.0,1.0,East,0.0
+ORD00765,books,13.07,4,34.0,2.0,North,20.0
+ORD00688,electronics,219.85,2,53.0,2.0,West,5.0
+ORD00604,Sports,29.5,1,34.0,3.0,South,15.0
+ORD00621,clothing,38.24,2,31.0,5.0,East,0.0
+ORD00792,Sports,26.81,1,45.0,3.0,North,0.0
+ORD00583,sports,13.01,4,40.0,5.0,East,5.0
+ORD00673,electronics,293.81,4,18.0,2.0,North,0.0
+ORD00332,Home & Garden,93.37,1,61.0,1.0,South,0.0
+ORD00269,Home & Garden,47.89,4,38.0,1.0,South,0.0
+ORD00337,home & garden,85.19,2,29.0,,South,0.0
+ORD00091,CLOTHING,350.13,7,30.0,3.0,North,0.0
+ORD00080,clothing,47.55,3,38.0,4.0,,0.0
+ORD00703,CLOTHING,27.67,4,24.0,5.0,West,0.0
